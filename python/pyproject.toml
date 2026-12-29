@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiny-sleep"
+version = "0.1.0"
+description = "Compact 4-stage wrist sleep staging models (522 B to 19.3 KB) with portable Python, Swift, and Kotlin inference."
+readme = "../README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+authors = [
+    { name = "Cortexa AI" },
+]
+keywords = ["sleep-staging", "wearables", "edge-ai", "tcn", "tinyml", "heart-rate", "actigraphy"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+]
+
+[project.scripts]
+tiny-sleep = "tiny_sleep.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Cortexa-AI/tiny-sleep"
+Repository = "https://github.com/Cortexa-AI/tiny-sleep"
+Models = "https://huggingface.co/CortexaAI/tiny-sleep"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["tiny_sleep*"]

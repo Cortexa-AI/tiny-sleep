@@ -1,0 +1,14 @@
+tiny-sleep
+Copyright 2026 Cortexa AI, Inc.
+
+This product includes software and trained model parameters developed by
+Cortexa AI, Inc. (https://github.com/Cortexa-AI/tiny-sleep).
+
+Dataset Attribution (ODC-By v1.0):
+The pre-trained model weights in models/ and the public replay fixtures in
+fixtures/golden_replay.json were derived from the PhysioNet SleepAccel dataset:
+
+  Walch, O. (2019). Motion and heart rate from a wrist-worn wearable and
+  labeled sleep from polysomnography (version 1.0.0). PhysioNet.
+  DOI: https://doi.org/10.13026/hmhs-py35
+  License: Open Data Commons Attribution License v1.0 (ODC-By v1.0)

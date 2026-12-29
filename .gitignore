@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+python/build/
+python/dist/
+swift/.build/
+swift/.swiftpm/
+kotlin/.gradle/
+kotlin/build/

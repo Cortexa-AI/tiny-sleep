@@ -1,0 +1,738 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/Cortexa-AI/tiny-sleep",
+  "huggingface": "https://huggingface.co/CortexaAI/tiny-sleep",
+  "license": "Apache-2.0",
+  "classes": [
+    "awake",
+    "core",
+    "deep",
+    "rem"
+  ],
+  "models": {
+    "BC_F": {
+      "id": "BC_F",
+      "file": "BC_F.bin",
+      "format": "SLP1",
+      "sha256": "b612eb39409d17eb5776be18705daeb61afa0fb1e30b45fcf7dc29e03e5b55d8",
+      "bytes": 19732,
+      "params": 9772,
+      "fitted_coefficients": 8950,
+      "normalization_values": 782,
+      "prior_values": 40,
+      "extra_int8_scales": 0,
+      "track": "full_night_4b",
+      "family": "tcn",
+      "requires_motion": true,
+      "min_minutes": 202,
+      "classes": [
+        "awake",
+        "core",
+        "deep",
+        "rem"
+      ],
+      "shapes": [
+        [
+          34
+        ],
+        [
+          2,
+          164
+        ],
+        [
+          12,
+          164,
+          1
+        ],
+        [
+          12
+        ],
+        [
+          12,
+          12,
+          5
+        ],
+        [
+          12
+        ],
+        [
+          12,
+          12,
+          5
+        ],
+        [
+          12
+        ],
+        [
+          12,
+          12,
+          5
+        ],
+        [
+          12
+        ],
+        [
+          4,
+          12,
+          1
+        ],
+        [
+          4
+        ],
+        [
+          2,
+          77
+        ],
+        [
+          12,
+          77,
+          1
+        ],
+        [
+          12
+        ],
+        [
+          12,
+          12,
+          5
+        ],
+        [
+          12
+        ],
+        [
+          12,
+          12,
+          5
+        ],
+        [
+          12
+        ],
+        [
+          12,
+          12,
+          5
+        ],
+        [
+          12
+        ],
+        [
+          4,
+          12,
+          1
+        ],
+        [
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          2,
+          150
+        ],
+        [
+          6,
+          150,
+          1
+        ],
+        [
+          6
+        ],
+        [
+          6,
+          6,
+          5
+        ],
+        [
+          6
+        ],
+        [
+          6,
+          6,
+          5
+        ],
+        [
+          6
+        ],
+        [
+          6,
+          6,
+          5
+        ],
+        [
+          6
+        ],
+        [
+          4,
+          6,
+          1
+        ],
+        [
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          8
+        ],
+        [
+          4
+        ]
+      ],
+      "recipe": {
+        "kind": "session_small",
+        "basis": "edge",
+        "decoder": "marginal",
+        "strength": 0.4,
+        "balance": 0.42,
+        "ridge": 0.016,
+        "width": 12,
+        "epochs": 45,
+        "seeds": [
+          42
+        ],
+        "instance": 0.0,
+        "mask": true,
+        "int8": false
+      },
+      "cv_metrics": {
+        "dataset": "physionet-sleepaccel-v1.0.0",
+        "evaluation": "5-fold subject cross-validation (31 subjects)",
+        "n_subjects": 31,
+        "n_minutes": 13404,
+        "kappa": 0.548709,
+        "accuracy": 0.717323,
+        "macro_f1": 0.675984,
+        "sleep_sensitivity": 0.968832,
+        "wake_recall": 0.551447,
+        "core_recall": 0.753729,
+        "deep_recall": 0.691264,
+        "rem_recall": 0.712538,
+        "onset_mae_min": 6.3548,
+        "offset_mae_min": 3.3226
+      },
+      "benchmark_python_cpu_m1_max": {
+        "median_night_minutes": 476,
+        "median_wall_ms": 10.327,
+        "median_cpu_ms": 10.261
+      }
+    },
+    "BG_T": {
+      "id": "BG_T",
+      "file": "BG_T.bin",
+      "format": "SLQ1",
+      "sha256": "f2204f292515633f11b6bc3ef20ffce05d70b716521c671dccbda396601166c4",
+      "bytes": 8847,
+      "params": 7914,
+      "fitted_coefficients": 7412,
+      "normalization_values": 482,
+      "prior_values": 20,
+      "extra_int8_scales": 104,
+      "track": "session_4b",
+      "family": "tcn",
+      "requires_motion": true,
+      "min_minutes": 2,
+      "classes": [
+        "awake",
+        "core",
+        "deep",
+        "rem"
+      ],
+      "shapes": [
+        [
+          2,
+          164
+        ],
+        [
+          12,
+          164,
+          1
+        ],
+        [
+          12
+        ],
+        [
+          12,
+          12,
+          5
+        ],
+        [
+          12
+        ],
+        [
+          12,
+          12,
+          5
+        ],
+        [
+          12
+        ],
+        [
+          12,
+          12,
+          5
+        ],
+        [
+          12
+        ],
+        [
+          4,
+          12,
+          1
+        ],
+        [
+          4
+        ],
+        [
+          2,
+          77
+        ],
+        [
+          12,
+          77,
+          1
+        ],
+        [
+          12
+        ],
+        [
+          12,
+          12,
+          5
+        ],
+        [
+          12
+        ],
+        [
+          12,
+          12,
+          5
+        ],
+        [
+          12
+        ],
+        [
+          12,
+          12,
+          5
+        ],
+        [
+          12
+        ],
+        [
+          4,
+          12,
+          1
+        ],
+        [
+          4
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "recipe": {
+        "kind": "fusion",
+        "basis": "edge",
+        "decoder": "marginal",
+        "strength": 0.4,
+        "balance": 0.42,
+        "ridge": 0.016,
+        "width": 12,
+        "epochs": 45,
+        "seeds": [
+          42
+        ],
+        "instance": 0.0,
+        "mask": true,
+        "int8": true
+      },
+      "cv_metrics": {
+        "dataset": "physionet-sleepaccel-v1.0.0",
+        "evaluation": "5-fold subject cross-validation (31 subjects)",
+        "n_subjects": 31,
+        "n_minutes": 12827,
+        "kappa": 0.537586,
+        "accuracy": 0.721993,
+        "macro_f1": 0.631305,
+        "sleep_sensitivity": 0.975411,
+        "wake_recall": 0.343328,
+        "core_recall": 0.758747,
+        "deep_recall": 0.712968,
+        "rem_recall": 0.721373,
+        "onset_mae_min": 1.0645,
+        "offset_mae_min": 0.0323
+      },
+      "benchmark_python_cpu_m1_max": {
+        "median_night_minutes": 462,
+        "median_wall_ms": 5.894,
+        "median_cpu_ms": 5.839
+      }
+    },
+    "AL_H": {
+      "id": "AL_H",
+      "file": "AL_H.bin",
+      "format": "SLP1",
+      "sha256": "ffaeedfb77169b05840246e33540092b58f377623fedbeeed7efe7ee9f2cc740",
+      "bytes": 14183,
+      "params": 7032,
+      "fitted_coefficients": 6656,
+      "normalization_values": 356,
+      "prior_values": 20,
+      "extra_int8_scales": 0,
+      "track": "session_hr_1m",
+      "family": "tcn",
+      "requires_motion": false,
+      "min_minutes": 2,
+      "classes": [
+        "awake",
+        "core",
+        "deep",
+        "rem"
+      ],
+      "shapes": [
+        [
+          2,
+          89
+        ],
+        [
+          12,
+          89,
+          1
+        ],
+        [
+          12
+        ],
+        [
+          12,
+          12,
+          5
+        ],
+        [
+          12
+        ],
+        [
+          12,
+          12,
+          5
+        ],
+        [
+          12
+        ],
+        [
+          12,
+          12,
+          5
+        ],
+        [
+          12
+        ],
+        [
+          4,
+          12,
+          1
+        ],
+        [
+          4
+        ],
+        [
+          2,
+          89
+        ],
+        [
+          12,
+          89,
+          1
+        ],
+        [
+          12
+        ],
+        [
+          12,
+          12,
+          5
+        ],
+        [
+          12
+        ],
+        [
+          12,
+          12,
+          5
+        ],
+        [
+          12
+        ],
+        [
+          12,
+          12,
+          5
+        ],
+        [
+          12
+        ],
+        [
+          4,
+          12,
+          1
+        ],
+        [
+          4
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "recipe": {
+        "kind": "tcn",
+        "basis": "dynamics",
+        "decoder": "vit",
+        "strength": 0.4,
+        "balance": 0.42,
+        "ridge": 0.016,
+        "width": 12,
+        "epochs": 45,
+        "seeds": [
+          42,
+          1729
+        ],
+        "instance": 0.0,
+        "mask": false,
+        "int8": false
+      },
+      "cv_metrics": {
+        "dataset": "physionet-sleepaccel-v1.0.0",
+        "evaluation": "5-fold subject cross-validation (31 subjects)",
+        "n_subjects": 31,
+        "n_minutes": 12827,
+        "kappa": 0.499554,
+        "accuracy": 0.701411,
+        "macro_f1": 0.572592,
+        "sleep_sensitivity": 0.989062,
+        "wake_recall": 0.148426,
+        "core_recall": 0.749254,
+        "deep_recall": 0.693435,
+        "rem_recall": 0.711859,
+        "onset_mae_min": 1.0645,
+        "offset_mae_min": 0.0323
+      },
+      "benchmark_python_cpu_m1_max": {
+        "median_night_minutes": 462,
+        "median_wall_ms": 3.374,
+        "median_cpu_ms": 3.359
+      }
+    },
+    "B_F": {
+      "id": "B_F",
+      "file": "B_F.bin",
+      "format": "SLP1",
+      "sha256": "1a162431165c1c0a3a99bed56a07c14b02bf2ae97701e5706ac66a60c9485535",
+      "bytes": 522,
+      "params": 254,
+      "fitted_coefficients": 234,
+      "normalization_values": 0,
+      "prior_values": 20,
+      "extra_int8_scales": 0,
+      "track": "full_night_4b",
+      "family": "symbolic",
+      "requires_motion": true,
+      "min_minutes": 2,
+      "classes": [
+        "awake",
+        "core",
+        "deep",
+        "rem"
+      ],
+      "shapes": [
+        [
+          78,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "recipe": {
+        "kind": "symbolic",
+        "basis": "bands",
+        "decoder": "vit",
+        "strength": 0.4,
+        "balance": 0.42,
+        "ridge": 0.016,
+        "width": 12,
+        "epochs": 45,
+        "seeds": [
+          42
+        ],
+        "instance": 0.0,
+        "mask": false,
+        "int8": false
+      },
+      "cv_metrics": {
+        "dataset": "physionet-sleepaccel-v1.0.0",
+        "evaluation": "5-fold subject cross-validation (31 subjects)",
+        "n_subjects": 31,
+        "n_minutes": 13404,
+        "kappa": 0.491665,
+        "accuracy": 0.687556,
+        "macro_f1": 0.633525,
+        "sleep_sensitivity": 0.969079,
+        "wake_recall": 0.476688,
+        "core_recall": 0.756306,
+        "deep_recall": 0.60662,
+        "rem_recall": 0.655114,
+        "onset_mae_min": 7.9032,
+        "offset_mae_min": 5.8387
+      },
+      "benchmark_python_cpu_m1_max": {
+        "median_night_minutes": 476,
+        "median_wall_ms": 2.532,
+        "median_cpu_ms": 2.497
+      }
+    },
+    "B_T": {
+      "id": "B_T",
+      "file": "B_T.bin",
+      "format": "SLP1",
+      "sha256": "7abd220e06c94e0de97c7420f001a213ff32b035dca06966eaefe05c339331d7",
+      "bytes": 522,
+      "params": 254,
+      "fitted_coefficients": 234,
+      "normalization_values": 0,
+      "prior_values": 20,
+      "extra_int8_scales": 0,
+      "track": "session_4b",
+      "family": "symbolic",
+      "requires_motion": true,
+      "min_minutes": 2,
+      "classes": [
+        "awake",
+        "core",
+        "deep",
+        "rem"
+      ],
+      "shapes": [
+        [
+          78,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "recipe": {
+        "kind": "symbolic",
+        "basis": "bands",
+        "decoder": "vit",
+        "strength": 0.4,
+        "balance": 0.42,
+        "ridge": 0.016,
+        "width": 12,
+        "epochs": 45,
+        "seeds": [
+          42
+        ],
+        "instance": 0.0,
+        "mask": false,
+        "int8": false
+      },
+      "cv_metrics": {
+        "dataset": "physionet-sleepaccel-v1.0.0",
+        "evaluation": "5-fold subject cross-validation (31 subjects)",
+        "n_subjects": 31,
+        "n_minutes": 12827,
+        "kappa": 0.488808,
+        "accuracy": 0.698916,
+        "macro_f1": 0.605879,
+        "sleep_sensitivity": 0.981168,
+        "wake_recall": 0.326837,
+        "core_recall": 0.765256,
+        "deep_recall": 0.622897,
+        "rem_recall": 0.664628,
+        "onset_mae_min": 1.1613,
+        "offset_mae_min": 0.7742
+      },
+      "benchmark_python_cpu_m1_max": {
+        "median_night_minutes": 462,
+        "median_wall_ms": 2.463,
+        "median_cpu_ms": 2.383
+      }
+    },
+    "M_H": {
+      "id": "M_H",
+      "file": "M_H.bin",
+      "format": "SLP1",
+      "sha256": "f6851233b23aaa7acc396ad36935d397a991a48fd687159c4cbf2abbb048fbc9",
+      "bytes": 522,
+      "params": 254,
+      "fitted_coefficients": 234,
+      "normalization_values": 0,
+      "prior_values": 20,
+      "extra_int8_scales": 0,
+      "track": "session_hr_1m",
+      "family": "symbolic",
+      "requires_motion": false,
+      "min_minutes": 2,
+      "classes": [
+        "awake",
+        "core",
+        "deep",
+        "rem"
+      ],
+      "shapes": [
+        [
+          78,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "recipe": {
+        "kind": "symbolic",
+        "basis": "context",
+        "decoder": "vit",
+        "strength": 0.4,
+        "balance": 0.42,
+        "ridge": 0.016,
+        "width": 12,
+        "epochs": 45,
+        "seeds": [
+          42
+        ],
+        "instance": 0.0,
+        "mask": false,
+        "int8": false
+      },
+      "cv_metrics": {
+        "dataset": "physionet-sleepaccel-v1.0.0",
+        "evaluation": "5-fold subject cross-validation (31 subjects)",
+        "n_subjects": 31,
+        "n_minutes": 12827,
+        "kappa": 0.46388,
+        "accuracy": 0.684572,
+        "macro_f1": 0.547864,
+        "sleep_sensitivity": 0.981743,
+        "wake_recall": 0.149925,
+        "core_recall": 0.756984,
+        "deep_recall": 0.576234,
+        "rem_recall": 0.692151,
+        "onset_mae_min": 1.0645,
+        "offset_mae_min": 0.4194
+      },
+      "benchmark_python_cpu_m1_max": {
+        "median_night_minutes": 462,
+        "median_wall_ms": 2.264,
+        "median_cpu_ms": 2.259
+      }
+    }
+  }
+}
